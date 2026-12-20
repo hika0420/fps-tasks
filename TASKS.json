@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:50:33+09:00",
+  "updated": "2026-12-21T08:47:05+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -81,6 +81,24 @@
       "note": "#27と一緒に確認",
       "updated": "2026-12-21T00:50:33+09:00",
       "url": "https://github.com/hika0420/FPS/issues/30"
+    },
+    {
+      "id": "pr32",
+      "title": "#32 チーム分け",
+      "status": "open",
+      "kind": "check",
+      "note": "#28の後に確認（メニュー10を実行）",
+      "updated": "2026-12-21T08:47:05+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/33"
+    },
+    {
+      "id": "pr31",
+      "title": "#31 CLAUDE.md更新",
+      "status": "open",
+      "kind": "merge",
+      "note": "文書のみ。確認不要",
+      "updated": "2026-12-21T08:47:05+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/34"
     }
   ]
 }
