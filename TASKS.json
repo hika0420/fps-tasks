@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:02:48+09:00",
+  "updated": "2026-12-21T00:16:01+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -40,10 +40,10 @@
     {
       "id": "report-rule",
       "title": "レポート判定",
-      "status": "open",
+      "status": "done",
       "kind": "decide",
-      "note": "確認の質問に返事",
-      "updated": "2026-12-21T00:02:48+09:00",
+      "note": "決定済み",
+      "updated": "2026-12-21T00:16:01+09:00",
       "url": "https://github.com/hika0420/FPS/issues/21"
     },
     {
