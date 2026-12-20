@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-20T17:14:47+09:00",
+  "updated": "2026-12-20T23:46:04+09:00",
   "tasks": [
     {
       "id": "pr12",
       "title": "#12 表示名",
       "status": "open",
-      "kind": "check",
-      "note": "確認してマージ許可",
-      "updated": "2026-12-20T17:14:47+09:00",
+      "kind": "merge",
+      "note": "確認OK。タップしてマージを許可",
+      "updated": "2026-12-20T23:46:04+09:00",
       "url": "https://github.com/hika0420/FPS/issues/17"
     },
     {
