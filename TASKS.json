@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:28:02+09:00",
+  "updated": "2026-12-21T00:50:33+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -63,6 +63,24 @@
       "note": "マージ済み",
       "updated": "2026-12-21T00:20:18+09:00",
       "url": "https://github.com/hika0420/FPS/issues/25"
+    },
+    {
+      "id": "pr27",
+      "title": "#27 遅延テスト",
+      "status": "open",
+      "kind": "check",
+      "note": "17時以降にUnity確認",
+      "updated": "2026-12-21T00:50:33+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/29"
+    },
+    {
+      "id": "pr28",
+      "title": "#28 遅延補償",
+      "status": "open",
+      "kind": "check",
+      "note": "#27と一緒に確認",
+      "updated": "2026-12-21T00:50:33+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/30"
     }
   ]
 }
