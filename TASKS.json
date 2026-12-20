@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:16:01+09:00",
+  "updated": "2026-12-21T00:16:29+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -54,6 +54,15 @@
       "note": "マージ済み",
       "updated": "2026-12-21T00:02:48+09:00",
       "url": "https://github.com/hika0420/FPS/issues/23"
+    },
+    {
+      "id": "pr24",
+      "title": "#24 判定の仕様",
+      "status": "open",
+      "kind": "merge",
+      "note": "内容を見て許可",
+      "updated": "2026-12-21T00:16:29+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/25"
     }
   ]
 }
