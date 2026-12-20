@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:20:18+09:00",
+  "updated": "2026-12-21T00:28:02+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -22,19 +22,19 @@
     {
       "id": "pr14",
       "title": "#14 状態履歴",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "#15と一緒に確認",
-      "updated": "2026-12-21T00:20:18+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-21T00:28:02+09:00",
       "url": "https://github.com/hika0420/FPS/issues/19"
     },
     {
       "id": "pr15",
       "title": "#15 キルカメラ",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "今Unityで確認できる",
-      "updated": "2026-12-21T00:20:18+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-21T00:28:02+09:00",
       "url": "https://github.com/hika0420/FPS/issues/20"
     },
     {
