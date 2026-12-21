@@ -1,176 +1,185 @@
 {
-  "updated": "2026-12-21T13:12:48+09:00",
-  "tasks": [
-    {
-      "id": "pr12",
-      "title": "#12 表示名",
-      "status": "done",
-      "kind": "merge",
-      "note": "マージ済み",
-      "updated": "2026-12-20T23:47:24+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/17"
-    },
-    {
-      "id": "pr16",
-      "title": "#16 チート選択",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-21T00:02:48+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/18"
-    },
-    {
-      "id": "pr14",
-      "title": "#14 状態履歴",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-21T00:28:02+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/19"
-    },
-    {
-      "id": "pr15",
-      "title": "#15 キルカメラ",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-21T00:28:02+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/20"
-    },
-    {
-      "id": "report-rule",
-      "title": "レポート判定",
-      "status": "done",
-      "kind": "decide",
-      "note": "決定済み",
-      "updated": "2026-12-21T00:16:01+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/21"
-    },
-    {
-      "id": "pr22",
-      "title": "#22 指示ルール",
-      "status": "done",
-      "kind": "merge",
-      "note": "マージ済み",
-      "updated": "2026-12-21T00:02:48+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/23"
-    },
-    {
-      "id": "pr24",
-      "title": "#24 判定の仕様",
-      "status": "done",
-      "kind": "merge",
-      "note": "マージ済み",
-      "updated": "2026-12-21T00:20:18+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/25"
-    },
-    {
-      "id": "pr27",
-      "title": "#27 遅延テスト",
-      "status": "open",
-      "kind": "check",
-      "note": "17時以降にUnity確認",
-      "updated": "2026-12-21T00:50:33+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/29"
-    },
-    {
-      "id": "pr28",
-      "title": "#28 遅延補償",
-      "status": "open",
-      "kind": "check",
-      "note": "#27と一緒に確認",
-      "updated": "2026-12-21T00:50:33+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/30"
-    },
-    {
-      "id": "pr32",
-      "title": "#32 チーム分け",
-      "status": "open",
-      "kind": "check",
-      "note": "#28の後に確認（メニュー10を実行）",
-      "updated": "2026-12-21T08:47:05+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/33"
-    },
-    {
-      "id": "pr31",
-      "title": "#31 CLAUDE.md更新",
-      "status": "done",
-      "kind": "merge",
-      "note": "文書のみ。確認不要",
-      "updated": "2026-12-21T12:43:42+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/34"
-    },
-    {
-      "id": "pr35",
-      "title": "#35 チーム別スポーン地点",
-      "status": "open",
-      "kind": "check",
-      "note": "Unityで地点を並べて確認。決定の反映は別PR",
-      "updated": "2026-12-21T12:20:08+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/39"
-    },
-    {
-      "id": "pr36",
-      "title": "#36 ホスト開始ボタン",
-      "status": "open",
-      "kind": "check",
-      "note": "Enterで開始できるか確認",
-      "updated": "2026-12-21T12:20:08+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/40"
-    },
-    {
-      "id": "pr37",
-      "title": "#37 チーム別スコア",
-      "status": "open",
-      "kind": "check",
-      "note": "10点でチームの勝敗が出るか確認",
-      "updated": "2026-12-21T12:20:08+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/41"
-    },
-    {
-      "id": "pr38",
-      "title": "#38 終了画面（キル・デス・スコア）",
-      "status": "open",
-      "kind": "check",
-      "note": "Tools→FPS→6 を実行して確認",
-      "updated": "2026-12-21T12:20:08+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/42"
-    },
-    {
-      "id": "pr43",
-      "title": "#43 スポーン（本命・サブ・サブのサブ）",
-      "status": "open",
-      "kind": "check",
-      "note": "開始時と復帰時に味方が別の地点に出るか確認",
-      "updated": "2026-12-21T12:21:51+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/44"
-    },
-    {
-      "id": "pr46",
-      "title": "#46 入力の安全対策",
-      "status": "open",
-      "kind": "check",
-      "note": "名前に <size=999> を入れて画面が壊れないか確認",
-      "updated": "2026-12-21T12:51:05+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/47"
-    },
-    {
-      "id": "pr48",
-      "title": "#48 同じ名前で入り直すと戻る",
-      "status": "open",
-      "kind": "check",
-      "note": "抜けて同じ名前で入り直し、チームと点が戻るか確認",
-      "updated": "2026-12-21T13:00:38+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/49"
-    },
-    {
-      "id": "pr50",
-      "title": "#50 全員退出の10秒待ち",
-      "status": "open",
-      "kind": "check",
-      "note": "抜けて10秒待ち→再開／戻らず勝敗を確認",
-      "updated": "2026-12-21T13:12:48+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/51"
-    }
-  ]
+ "updated": "2026-12-21T18:31:07+09:00",
+ "tasks": [
+  {
+   "id": "pr12",
+   "title": "#12 表示名",
+   "status": "done",
+   "kind": "merge",
+   "note": "マージ済み",
+   "updated": "2026-12-20T23:47:24+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/17"
+  },
+  {
+   "id": "pr16",
+   "title": "#16 チート選択",
+   "status": "done",
+   "kind": "check",
+   "note": "マージ済み",
+   "updated": "2026-12-21T00:02:48+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/18"
+  },
+  {
+   "id": "pr14",
+   "title": "#14 状態履歴",
+   "status": "done",
+   "kind": "check",
+   "note": "マージ済み",
+   "updated": "2026-12-21T00:28:02+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/19"
+  },
+  {
+   "id": "pr15",
+   "title": "#15 キルカメラ",
+   "status": "done",
+   "kind": "check",
+   "note": "マージ済み",
+   "updated": "2026-12-21T00:28:02+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/20"
+  },
+  {
+   "id": "report-rule",
+   "title": "レポート判定",
+   "status": "done",
+   "kind": "decide",
+   "note": "決定済み",
+   "updated": "2026-12-21T00:16:01+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/21"
+  },
+  {
+   "id": "pr22",
+   "title": "#22 指示ルール",
+   "status": "done",
+   "kind": "merge",
+   "note": "マージ済み",
+   "updated": "2026-12-21T00:02:48+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/23"
+  },
+  {
+   "id": "pr24",
+   "title": "#24 判定の仕様",
+   "status": "done",
+   "kind": "merge",
+   "note": "マージ済み",
+   "updated": "2026-12-21T00:20:18+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/25"
+  },
+  {
+   "id": "pr27",
+   "title": "#27 遅延テスト",
+   "status": "open",
+   "kind": "check",
+   "note": "17時以降にUnity確認",
+   "updated": "2026-12-21T00:50:33+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/29"
+  },
+  {
+   "id": "pr28",
+   "title": "#28 遅延補償",
+   "status": "open",
+   "kind": "check",
+   "note": "#27と一緒に確認",
+   "updated": "2026-12-21T00:50:33+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/30"
+  },
+  {
+   "id": "pr32",
+   "title": "#32 チーム分け",
+   "status": "open",
+   "kind": "check",
+   "note": "#28の後に確認（メニュー10を実行）",
+   "updated": "2026-12-21T08:47:05+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/33"
+  },
+  {
+   "id": "pr31",
+   "title": "#31 CLAUDE.md更新",
+   "status": "done",
+   "kind": "merge",
+   "note": "文書のみ。確認不要",
+   "updated": "2026-12-21T12:43:42+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/34"
+  },
+  {
+   "id": "pr35",
+   "title": "#35 チーム別スポーン地点",
+   "status": "open",
+   "kind": "check",
+   "note": "Unityで地点を並べて確認。決定の反映は別PR",
+   "updated": "2026-12-21T12:20:08+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/39"
+  },
+  {
+   "id": "pr36",
+   "title": "#36 ホスト開始ボタン",
+   "status": "open",
+   "kind": "check",
+   "note": "Enterで開始できるか確認",
+   "updated": "2026-12-21T12:20:08+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/40"
+  },
+  {
+   "id": "pr37",
+   "title": "#37 チーム別スコア",
+   "status": "open",
+   "kind": "check",
+   "note": "10点でチームの勝敗が出るか確認",
+   "updated": "2026-12-21T12:20:08+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/41"
+  },
+  {
+   "id": "pr38",
+   "title": "#38 終了画面（キル・デス・スコア）",
+   "status": "open",
+   "kind": "check",
+   "note": "Tools→FPS→6 を実行して確認",
+   "updated": "2026-12-21T12:20:08+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/42"
+  },
+  {
+   "id": "pr43",
+   "title": "#43 スポーン（本命・サブ・サブのサブ）",
+   "status": "open",
+   "kind": "check",
+   "note": "開始時と復帰時に味方が別の地点に出るか確認",
+   "updated": "2026-12-21T12:21:51+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/44"
+  },
+  {
+   "id": "pr46",
+   "title": "#46 入力の安全対策",
+   "status": "open",
+   "kind": "check",
+   "note": "名前に <size=999> を入れて画面が壊れないか確認",
+   "updated": "2026-12-21T12:51:05+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/47"
+  },
+  {
+   "id": "pr48",
+   "title": "#48 同じ名前で入り直すと戻る",
+   "status": "open",
+   "kind": "check",
+   "note": "抜けて同じ名前で入り直し、チームと点が戻るか確認",
+   "updated": "2026-12-21T13:00:38+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/49"
+  },
+  {
+   "id": "pr50",
+   "title": "#50 全員退出の10秒待ち",
+   "status": "open",
+   "kind": "check",
+   "note": "抜けて10秒待ち→再開／戻らず勝敗を確認",
+   "updated": "2026-12-21T13:12:48+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/51"
+  },
+  {
+   "id": "pr52",
+   "title": "#52 APIレビューの料金上限",
+   "status": "open",
+   "kind": "merge",
+   "note": "Unity確認不要。読んでマージ判断",
+   "updated": "2026-12-21T18:31:07+09:00",
+   "url": "https://github.com/hika0420/FPS/issues/53"
+  }
+ ]
 }
