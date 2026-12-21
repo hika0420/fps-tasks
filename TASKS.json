@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:31:07+09:00",
+ "updated": "2026-12-21T18:50:08+09:00",
  "tasks": [
   {
    "id": "pr12",
@@ -175,10 +175,10 @@
   {
    "id": "pr52",
    "title": "#52 APIレビューの料金上限",
-   "status": "open",
+   "status": "done",
    "kind": "merge",
-   "note": "Unity確認不要。読んでマージ判断",
-   "updated": "2026-12-21T18:31:07+09:00",
+   "note": "マージ済み",
+   "updated": "2026-12-21T18:50:08+09:00",
    "url": "https://github.com/hika0420/FPS/issues/53"
   }
  ]
