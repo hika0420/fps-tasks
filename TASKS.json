@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:21:51+09:00",
+  "updated": "2026-12-21T12:43:42+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -94,10 +94,10 @@
     {
       "id": "pr31",
       "title": "#31 CLAUDE.md更新",
-      "status": "open",
+      "status": "done",
       "kind": "merge",
       "note": "文書のみ。確認不要",
-      "updated": "2026-12-21T08:47:05+09:00",
+      "updated": "2026-12-21T12:43:42+09:00",
       "url": "https://github.com/hika0420/FPS/issues/34"
     },
     {
