@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:43:42+09:00",
+  "updated": "2026-12-21T12:51:05+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -144,6 +144,15 @@
       "note": "開始時と復帰時に味方が別の地点に出るか確認",
       "updated": "2026-12-21T12:21:51+09:00",
       "url": "https://github.com/hika0420/FPS/issues/44"
+    },
+    {
+      "id": "pr46",
+      "title": "#46 入力の安全対策",
+      "status": "open",
+      "kind": "check",
+      "note": "名前に <size=999> を入れて画面が壊れないか確認",
+      "updated": "2026-12-21T12:51:05+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/47"
     }
   ]
 }
