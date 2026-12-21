@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:00:38+09:00",
+  "updated": "2026-12-21T13:12:48+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -162,6 +162,15 @@
       "note": "抜けて同じ名前で入り直し、チームと点が戻るか確認",
       "updated": "2026-12-21T13:00:38+09:00",
       "url": "https://github.com/hika0420/FPS/issues/49"
+    },
+    {
+      "id": "pr50",
+      "title": "#50 全員退出の10秒待ち",
+      "status": "open",
+      "kind": "check",
+      "note": "抜けて10秒待ち→再開／戻らず勝敗を確認",
+      "updated": "2026-12-21T13:12:48+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/51"
     }
   ]
 }
