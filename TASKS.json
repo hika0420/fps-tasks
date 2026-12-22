@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:07:04+09:00",
+  "updated": "2026-12-23T00:12:07+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -270,6 +270,15 @@
       "note": "Unityで確認してから、マージを指示",
       "updated": "2026-12-23T00:07:04+09:00",
       "url": "https://github.com/hika0420/FPS/pull/63"
+    },
+    {
+      "id": "pr64",
+      "title": "#64 Unity の設定を保存",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-23T00:12:07+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/64"
     }
   ]
 }
