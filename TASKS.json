@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:46:55+09:00",
+  "updated": "2026-12-23T00:07:04+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -261,6 +261,15 @@
       "note": "Unityで確認してから、マージを指示",
       "updated": "2026-12-22T23:46:55+09:00",
       "url": "https://github.com/hika0420/FPS/pull/62"
+    },
+    {
+      "id": "pr63",
+      "title": "#63 入り直した人は、抜けた時の位置から始まる",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-23T00:07:04+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/63"
     }
   ]
 }
