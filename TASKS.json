@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:56:15+09:00",
+  "updated": "2026-12-22T12:32:20+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -207,6 +207,15 @@
       "note": "Unityで確認してから、マージを指示",
       "updated": "2026-12-22T08:56:15+09:00",
       "url": "https://github.com/hika0420/FPS/pull/56"
+    },
+    {
+      "id": "pr57",
+      "title": "#57 試合中は新しい人を入れない・名前を必須に",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-22T12:32:20+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/57"
     }
   ]
 }
