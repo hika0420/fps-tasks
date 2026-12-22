@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:21:54+09:00",
+  "updated": "2026-12-23T01:33:10+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -297,6 +297,15 @@
       "note": "Unityで確認してマージ指示",
       "updated": "2026-12-23T01:21:54+09:00",
       "url": "https://github.com/hika0420/FPS/issues/67"
+    },
+    {
+      "id": "pr68",
+      "title": "#68 WallHack とオン／オフ",
+      "status": "open",
+      "kind": "check",
+      "note": "#66の後にUnityで確認",
+      "updated": "2026-12-23T01:33:10+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/69"
     }
   ]
 }
