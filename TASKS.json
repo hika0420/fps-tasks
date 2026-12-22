@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:37:19+09:00",
+  "updated": "2026-12-23T01:21:54+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -288,6 +288,15 @@
       "note": "マージ済み",
       "updated": "2026-12-23T00:36:17+09:00",
       "url": "https://github.com/hika0420/FPS/issues/65"
+    },
+    {
+      "id": "pr66",
+      "title": "#66 ミニマップ",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してマージ指示",
+      "updated": "2026-12-23T01:21:54+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/67"
     }
   ]
 }
