@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:52:31+09:00",
+  "updated": "2026-12-22T23:36:51+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -243,6 +243,15 @@
       "note": "Unityで確認してから、マージを指示",
       "updated": "2026-12-22T12:52:31+09:00",
       "url": "https://github.com/hika0420/FPS/pull/60"
+    },
+    {
+      "id": "pr61",
+      "title": "#61 同じ名前で入り直した時に体力も引き継ぐ",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-22T23:36:51+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/61"
     }
   ]
 }
