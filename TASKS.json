@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:32:16+09:00",
+  "updated": "2026-12-23T00:36:17+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -283,10 +283,10 @@
     {
       "id": "merge-stack",
       "title": "#27〜#64 をまとめてマージする？",
-      "status": "open",
+      "status": "done",
       "kind": "merge",
-      "note": "押すだけで指示できます",
-      "updated": "2026-12-23T00:17:19+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-23T00:36:17+09:00",
       "url": "https://github.com/hika0420/FPS/issues/65"
     }
   ]
