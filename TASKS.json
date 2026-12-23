@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:49:22+09:00",
+  "updated": "2026-12-23T23:50:09+09:00",
   "tasks": [
     {
       "id": "pr16",
@@ -378,6 +378,15 @@
       "note": "Unityで確認してから、マージを指示",
       "updated": "2026-12-23T21:23:37+09:00",
       "url": "https://github.com/hika0420/FPS/pull/86"
+    },
+    {
+      "id": "pr88",
+      "title": "#88 確認待ち",
+      "status": "open",
+      "kind": "check",
+      "note": "#86の後に確認",
+      "updated": "2026-12-23T23:50:09+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/89"
     }
   ]
 }
