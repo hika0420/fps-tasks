@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:10:19+09:00",
+  "updated": "2026-12-23T21:23:37+09:00",
   "tasks": [
     {
       "id": "pr12",
@@ -378,6 +378,15 @@
       "note": "#66〜#82の後に確認",
       "updated": "2026-12-23T21:10:19+09:00",
       "url": "https://github.com/hika0420/FPS/issues/85"
+    },
+    {
+      "id": "pr86",
+      "title": "#86 ゲーム中BANと味方の観戦",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-23T21:23:37+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/86"
     }
   ]
 }
