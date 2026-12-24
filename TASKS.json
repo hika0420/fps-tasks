@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:48:23+09:00",
+  "updated": "2026-12-24T18:50:12+09:00",
   "tasks": [
     {
       "id": "pr27",
@@ -99,15 +99,6 @@
       "note": "マージ済み",
       "updated": "2026-12-23T00:37:19+09:00",
       "url": "https://github.com/hika0420/FPS/issues/51"
-    },
-    {
-      "id": "pr52",
-      "title": "#52 APIレビューの料金上限",
-      "status": "done",
-      "kind": "merge",
-      "note": "マージ済み",
-      "updated": "2026-12-21T18:50:08+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/53"
     },
     {
       "id": "pr54",
