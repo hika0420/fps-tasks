@@ -1,104 +1,131 @@
 {
-  "updated": "2026-12-26T17:54:43+09:00",
+  "updated": "2026-12-27T13:36:41+09:00",
   "tasks": [
     {
       "id": "pr66",
       "title": "#66 ミニマップ",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "Unityで確認してマージ指示",
-      "updated": "2026-12-23T01:21:54+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/issues/67"
     },
     {
       "id": "pr68",
       "title": "#68 確認待ち",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "#66の後にUnityで確認",
-      "updated": "2026-12-23T17:30:04+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/issues/69"
     },
     {
       "id": "pr70",
       "title": "#70 確認待ち",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "#66・#68の後に確認",
-      "updated": "2026-12-23T17:30:04+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/issues/71"
     },
     {
       "id": "pr72",
       "title": "#72 確認待ち",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "#66・#68・#70の後に確認",
-      "updated": "2026-12-23T17:30:04+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/issues/73"
     },
     {
       "id": "pr76",
       "title": "#76 確認待ち",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "#66〜#72の後に確認",
-      "updated": "2026-12-23T18:50:27+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/issues/77"
     },
     {
       "id": "pr78",
       "title": "#78 確認待ち",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "#66〜#76の後に確認",
-      "updated": "2026-12-23T19:57:20+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/issues/79"
     },
     {
       "id": "pr80",
       "title": "#80 確認待ち",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "#66〜#78の後に確認",
-      "updated": "2026-12-23T21:03:03+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/issues/81"
     },
     {
       "id": "pr82",
       "title": "#82 確認待ち",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "#66〜#80の後に確認",
-      "updated": "2026-12-23T21:07:50+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/issues/83"
     },
     {
       "id": "pr84",
       "title": "#84 確認待ち",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "#66〜#82の後に確認",
-      "updated": "2026-12-23T21:10:19+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/issues/85"
     },
     {
       "id": "pr86",
       "title": "#86 ゲーム中BANと味方の観戦",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "Unityで確認してから、マージを指示",
-      "updated": "2026-12-23T21:23:37+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
       "url": "https://github.com/hika0420/FPS/pull/86"
     },
     {
       "id": "pr88",
       "title": "#88 確認待ち",
+      "status": "done",
+      "kind": "check",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:36:41+09:00",
+      "url": "https://github.com/hika0420/FPS/issues/89"
+    },
+    {
+      "id": "pr91",
+      "title": "#91 レポートをいつでも・1試合3回に、結果は5秒後。…",
       "status": "open",
       "kind": "check",
-      "note": "#86の後に確認",
-      "updated": "2026-12-23T23:50:09+09:00",
-      "url": "https://github.com/hika0420/FPS/issues/89"
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-27T13:36:41+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/91"
+    },
+    {
+      "id": "pr92",
+      "title": "#92 ロビーのチーム分け",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-27T13:36:41+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/92"
+    },
+    {
+      "id": "pr93",
+      "title": "#93 オンオフを Q キーに、弾道と重なる敵が赤くなる…",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-27T13:36:41+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/93"
     }
   ]
 }
