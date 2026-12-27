@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:36:41+09:00",
+  "updated": "2026-12-27T13:51:47+09:00",
   "tasks": [
     {
       "id": "pr66",
@@ -103,28 +103,28 @@
     {
       "id": "pr91",
       "title": "#91 レポートをいつでも・1試合3回に、結果は5秒後。…",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "Unityで確認してから、マージを指示",
-      "updated": "2026-12-27T13:36:41+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:51:47+09:00",
       "url": "https://github.com/hika0420/FPS/pull/91"
     },
     {
       "id": "pr92",
       "title": "#92 ロビーのチーム分け",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "Unityで確認してから、マージを指示",
-      "updated": "2026-12-27T13:36:41+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:51:47+09:00",
       "url": "https://github.com/hika0420/FPS/pull/92"
     },
     {
       "id": "pr93",
       "title": "#93 オンオフを Q キーに、弾道と重なる敵が赤くなる…",
-      "status": "open",
+      "status": "done",
       "kind": "check",
-      "note": "Unityで確認してから、マージを指示",
-      "updated": "2026-12-27T13:36:41+09:00",
+      "note": "マージ済み",
+      "updated": "2026-12-27T13:51:47+09:00",
       "url": "https://github.com/hika0420/FPS/pull/93"
     }
   ]
