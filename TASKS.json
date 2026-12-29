@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:34:21+09:00",
+  "updated": "2026-12-29T12:54:29+09:00",
   "tasks": [
     {
       "id": "pr66",
@@ -171,6 +171,15 @@
       "note": "Unityで確認してから、マージを指示",
       "updated": "2026-12-29T12:34:21+09:00",
       "url": "https://github.com/hika0420/FPS/pull/98"
+    },
+    {
+      "id": "pr99",
+      "title": "#99 レポート画面で最初の1人を選んでおく",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-29T12:54:29+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/99"
     }
   ]
 }
