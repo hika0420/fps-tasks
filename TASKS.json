@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:42:40+09:00",
+  "updated": "2026-12-30T09:55:38+09:00",
   "tasks": [
     {
       "id": "pr66",
@@ -193,11 +193,20 @@
     {
       "id": "pr101",
       "title": "#101 確認待ち",
+      "status": "done",
+      "kind": "check",
+      "note": "閉じた",
+      "updated": "2026-12-30T09:55:38+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/101"
+    },
+    {
+      "id": "pr102",
+      "title": "#102 確認待ち",
       "status": "open",
       "kind": "check",
       "note": "Unityで確認してから、マージを指示",
-      "updated": "2026-12-29T23:42:40+09:00",
-      "url": "https://github.com/hika0420/FPS/pull/101"
+      "updated": "2026-12-30T09:55:38+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/102"
     }
   ]
 }
