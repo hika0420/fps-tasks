@@ -1,15 +1,6 @@
 {
-  "updated": "2026-12-30T13:51:55+09:00",
+  "updated": "2026-12-30T15:17:22+09:00",
   "tasks": [
-    {
-      "id": "pr94",
-      "title": "#94 確認待ち",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-27T15:17:15+09:00",
-      "url": "https://github.com/hika0420/FPS/pull/94"
-    },
     {
       "id": "pr95",
       "title": "#95 確認待ち",
