@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:44:20+09:00",
+  "updated": "2026-12-31T02:55:54+09:00",
   "tasks": [
     {
       "id": "pr96",
@@ -72,6 +72,15 @@
       "note": "Unityで確認してから、マージを指示",
       "updated": "2026-12-30T10:10:45+09:00",
       "url": "https://github.com/hika0420/FPS/pull/103"
+    },
+    {
+      "id": "pr104",
+      "title": "#104 Fly を作る",
+      "status": "open",
+      "kind": "check",
+      "note": "Unityで確認してから、マージを指示",
+      "updated": "2026-12-31T02:55:54+09:00",
+      "url": "https://github.com/hika0420/FPS/pull/104"
     }
   ]
 }
