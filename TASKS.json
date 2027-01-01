@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-31T02:55:54+09:00",
+  "updated": "2027-01-01T13:53:28+09:00",
   "tasks": [
-    {
-      "id": "pr96",
-      "title": "#96 確認待ち",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-29T12:29:18+09:00",
-      "url": "https://github.com/hika0420/FPS/pull/96"
-    },
-    {
-      "id": "pr97",
-      "title": "#97 確認待ち",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-29T12:34:21+09:00",
-      "url": "https://github.com/hika0420/FPS/pull/97"
-    },
-    {
-      "id": "pr98",
-      "title": "#98 確認待ち",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-29T13:04:33+09:00",
-      "url": "https://github.com/hika0420/FPS/pull/98"
-    },
-    {
-      "id": "pr99",
-      "title": "#99 レポート画面で最初の1人を選んでおく",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-29T13:04:33+09:00",
-      "url": "https://github.com/hika0420/FPS/pull/99"
-    },
     {
       "id": "pr100",
       "title": "#100 仕様書",
