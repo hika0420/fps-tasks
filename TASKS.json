@@ -1,33 +1,6 @@
 {
-  "updated": "2027-01-01T14:43:49+09:00",
+  "updated": "2027-01-02T20:18:29+09:00",
   "tasks": [
-    {
-      "id": "pr100",
-      "title": "#100 仕様書",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-29T23:37:37+09:00",
-      "url": "https://github.com/hika0420/FPS/pull/100"
-    },
-    {
-      "id": "pr101",
-      "title": "#101 確認待ち",
-      "status": "done",
-      "kind": "check",
-      "note": "閉じた",
-      "updated": "2026-12-30T09:55:38+09:00",
-      "url": "https://github.com/hika0420/FPS/pull/101"
-    },
-    {
-      "id": "pr102",
-      "title": "#102 確認待ち",
-      "status": "done",
-      "kind": "check",
-      "note": "マージ済み",
-      "updated": "2026-12-30T10:05:43+09:00",
-      "url": "https://github.com/hika0420/FPS/pull/102"
-    },
     {
       "id": "pr103",
       "title": "#103 確認待ち",
